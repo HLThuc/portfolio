@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huynh Le Thuc - Backend Developer Portfolio</title>
+  <meta name="description" content="Detailed work history and technical portfolio of Huynh Le Thuc - Backend Developer.">
+  
+  <!-- Minimalist CSS Framework (Pico.css) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  
+  <style>
+    body {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+    header {
+      border-bottom: 1px solid var(--muted-border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    header h1 {
+      margin-bottom: 0.2rem;
+    }
+    .subtitle {
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 1.25rem;
+      margin-bottom: 0.8rem;
+    }
+    .contact-info {
+      font-size: 0.95rem;
+      color: var(--muted-color);
+    }
+    .contact-info span {
+      margin-right: 1.2rem;
+      display: inline-block;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--card-background-color);
+      border: 1px solid var(--muted-border-color);
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-family: monospace;
+      margin-right: 0.3rem;
+      margin-bottom: 0.3rem;
+    }
+    .company-block {
+      margin-bottom: 2.5rem;
+    }
+    .company-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px dashed var(--muted-border-color);
+      padding-bottom: 0.3rem;
+      margin-bottom: 1.2rem;
+    }
+    .company-header h3 {
+      margin: 0;
+    }
+    .date-badge {
+      font-size: 0.9rem;
+      color: var(--muted-color);
+      font-weight: 600;
+    }
+    article {
+      margin-bottom: 1.5rem;
+      padding: 1.25rem;
+      border: 1px solid var(--muted-border-color);
+      border-radius: 8px;
+    }
+    article h4 {
+      margin-bottom: 0.2rem;
+    }
+    .project-meta {
+      font-size: 0.88rem;
+      color: var(--muted-color);
+      margin-bottom: 0.6rem;
+    }
+    .stack-container {
+      margin-bottom: 0.8rem;
+      font-size: 0.9rem;
+    }
+    ul {
+      padding-left: 1.2rem;
+      margin-bottom: 0;
+    }
+    li {
+      margin-bottom: 0.4rem;
+      font-size: 0.93rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted-color);
+      border-top: 1px solid var(--muted-border-color);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER / ABOUT -->
+  <header>
+    <h1>Huynh Le Thuc</h1>
+    <div class="subtitle">Backend Developer</div>
+    <p>Backend Developer with 2+ years of experience in NestJS, Laravel, Python, and C#, specializing in API development, IoT integration, and video processing pipelines.</p>
+    <div class="contact-info">
+      <span>📍 Quang Ngai Province, Vietnam</span>
+      <span>📧 <a href="mailto:huynhlethuc76@gmail.com">huynhlethuc76@gmail.com</a></span>
+      <span>📱 0356931947</span>
+      <span>🌐 <a href="https://thuchl.io.vn">thuchl.io.vn</a></span>
+    </div>
+  </header>
+
+  <main>
+    <!-- SKILLS -->
+    <section>
+      <h2>Key Competencies</h2>
+      <div>
+        <strong>Languages:</strong>
+        <span class="badge">C#</span><span class="badge">C/C++</span><span class="badge">Python</span><span class="badge">PHP</span><span class="badge">TypeScript</span>
+      </div>
+      <div style="margin-top: 0.5rem;">
+        <strong>Frameworks & Tools:</strong>
+        <span class="badge">NestJS</span><span class="badge">Laravel</span><span class="badge">Avalonia UI</span><span class="badge">MySQL</span><span class="badge">PostgreSQL</span><span class="badge">SQLite</span><span class="badge">Git</span><span class="badge">Docker</span><span class="badge">Bash</span>
+      </div>
+    </section>
+
+    <hr style="margin: 2rem 0;">
+
+    <!-- WORK EXPERIENCE & DETAILED PROJECTS -->
+    <section>
+      <h2>Work Experience & Projects</h2>
+
+      <!-- COMPANY 1: D-SOFT JUNIOR -->
+      <div class="company-block">
+        <div class="company-header">
+          <h3>D-Soft Company | Junior Backend Developer</h3>
+          <span class="date-badge">05/2025 – 04/2026</span>
+        </div>
+
+        <!-- Holofan v3.1.0 -->
+        <article>
+          <h4>Project: Holofan Controller (ver 3.1.0)</h4>
+          <div class="project-meta">Period: 12/2025 – 04/2026 | Team Size: 3</div>
+          <div class="stack-container">
+            <strong>Tech Stack:</strong>
+            <span class="badge">NestJS</span><span class="badge">ThingsBoard RPC</span><span class="badge">PostgreSQL</span><span class="badge">TypeScript</span>
+          </div>
+          <ul>
+            <li>Redesigned and refactored PostgreSQL ERD to eliminate redundancy and enforce Primary/Foreign key constraints.</li>
+            <li>Refactored NestJS backend to align with the new database schema, optimizing complex SQL queries and joins.</li>
+            <li>Standardized RESTful APIs following strict conventions (HTTP methods, snake_case parameters).</li>
+            <li>Re-engineered device control workflows (start/stop/next/prev/play) using ThingsBoard RPC APIs instead of polling attribute loops. <strong>Reduced API latency from 3–4s to ~0.5s.</strong></li>
+          </ul>
+        </article>
+
+        <!-- Carbonix Automation Test -->
+        <article>
+          <h4>Project: Carbonix - Automation Test Tool</h4>
+          <div class="project-meta">Period: 01/2026 – 03/2026 | Team Size: 3</div>
+          <div class="stack-container">
+            <strong>Tech Stack:</strong>
+            <span class="badge">C#</span><span class="badge">Selenium</span><span class="badge">.NET</span>
+          </div>
+          <ul>
+            <li>Upgraded legacy C# Selenium test automation software to match new platform UI and business workflows.</li>
+          </ul>
+        </article>
+
+        <!-- Carbonix VN -->
+        <article>
+          <h4>Project: Carbonix - VN Localization</h4>
+          <div class="project-meta">Period: 12/2025 | Team Size: 7</div>
+          <div class="stack-container">
+            <strong>Tech Stack:</strong>
+            <span class="badge">Laravel</span><span class="badge">Vue.js</span><span class="badge">i18n</span>
+          </div>
+          <ul>
+            <li>Localized the platform UI/UX into Vietnamese and standardized technical terminology for end-users.</li>
+          </ul>
+        </article>
+
+        <!-- Carbonix Japan -->
+        <article>
+          <h4>Project: Carbonix (Japan Market)</h4>
+          <div class="project-meta">Period: 05/2025 – 11/2025 | Team Size: 30</div>
+          <div class="stack-container">
+            <strong>Tech Stack:</strong>
+            <span class="badge">Laravel</span><span class="badge">PostgreSQL</span><span class="badge">Redis</span><span class="badge">Node.js WebSocket</span><span class="badge">Vue.js</span>
+          </div>
+          <ul>
+            <li>Developed RESTful APIs and backend features based on Japanese client specifications.</li>
+            <li>Optimized database queries and fixed system bugs to maintain production stability.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- COMPANY 2: DIPRO-TECH -->
+      <div class="company-block">
+        <div class="company-header">
+          <h3>Dipro-Tech Company | Freelance C# Developer</h3>
+          <span class="date-badge">02/2025 – 07/2025</span>
+        </div>
+
+        <article>
+          <h4>Project: Eye Measurement Desktop App</h4>
+          <div class="project-meta">Period: 02/2025 – 07/2025 | Team Size: 10</div>
+          <div class="stack-container">
+            <strong>Tech Stack:</strong>
+            <span class="badge">C#</span><span class="badge">Avalonia UI</span><span class="badge">SQLite</span><span class="badge">Cross-Platform (Win/Ubuntu)</span>
+          </div>
+          <ul>
+            <li>Migrated legacy C++ desktop software to C# Avalonia UI to support Windows 7 Embedded and Ubuntu 20.04.</li>
+            <li>Implemented fullstack UI and core backend logic to adjust hardware parameters (backlight brightness, lens distance) based on optical medical specs.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- COMPANY 3: D-SOFT INTERN -->
+      <div class="company-block">
+        <div class="company-header">
+          <h3>D-Soft Company | Backend System Intern (Embedded & IoT)</h3>
+          <span class="date-badge">04/2024 – 05/2025</span>
+        </div>
+
+        <!-- Holofan v1-v3 -->
+        <article>
+          <h4>Project: Holofan Controller (ver 1.0.0 – 3.0.0)</h4>
+          <div class="project-meta">Period: 04/2024 – 02/2025 | Team Size: 8</div>
+          <div class="stack-container">
+            <strong>Tech Stack:</strong>
+            <span class="badge">NestJS</span><span class="badge">C++/OpenCV</span><span class="badge">Python</span><span class="badge">gRPC</span><span class="badge">ThingsBoard</span><span class="badge">MinIO</span><span class="badge">Raspberry Pi</span>
+          </div>
+          <ul>
+            <li>Developed Python gateway services on Raspberry Pi 3B+ and integrated ThingsBoard IoT APIs over IP protocols.</li>
+            <li>Rewrote video processing service from Python to C++ using bitwise operations, <strong>boosting processing speed by ~13x</strong> and improving video output quality.</li>
+            <li>Designed RESTful APIs with Swagger for Web and Mobile integration.</li>
+            <li>Engineered an automated playback scheduling module supporting recurring events (Google Calendar style).</li>
+          </ul>
+        </article>
+
+        <!-- Led-Monitor -->
+        <article>
+          <h4>Project: Led-Monitor Controller (ver 1.0.0 – 2.0.0)</h4>
+          <div class="project-meta">Period: 08/2024 – 11/2024 | Team Size: 8</div>
+          <div class="stack-container">
+            <strong>Tech Stack:</strong>
+            <span class="badge">Python</span><span class="badge">Raspberry Pi</span><span class="badge">NestJS</span><span class="badge">ThingsBoard</span>
+          </div>
+          <ul>
+            <li>Adapted Holofan core architecture to control large-screen LED display monitors for corporate events.</li>
+            <li>Rewrote Raspberry Pi LED control logic and implemented fast-forward, playlist modes, and custom loop behaviors.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section>
+      <h2>Education</h2>
+      <p>
+        <strong>Da Nang University of Science and Technology</strong> (2018 - 2023)<br>
+        <small>Major: Electrical Engineering | Graduation grade: Good</small>
+      </p>
+    </section>
+
+    <!-- LANGUAGE -->
+    <section>
+      <h2>Language</h2>
+      <p><strong>English:</strong> Intermediate reading</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Huynh Le Thuc. Built with plain HTML & Pico.css.</p>
+  </footer>
+
+</body>
+</html>
