@@ -101,6 +101,45 @@
       padding-top: 1.5rem;
       margin-top: 3rem;
     }
+    .diagram-container {
+      background-color: #ffffff;
+      border: 1px solid var(--muted-border-color);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin: 1rem 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow-x: auto;
+    }
+
+    .diagram-container img {
+      width: 100%;
+      height: auto;
+      max-width: 100%;
+      display: block;
+      color-scheme: light;
+      filter: none !important;
+    }
+
+    .optimization-note {
+      background-color: var(--card-background-color);
+      border-left: 4px solid var(--primary);
+      padding: 0.8rem 1rem;
+      margin-top: 1rem;
+      font-size: 0.9rem;
+      border-radius: 0 4px 4px 0;
+    }
+    
+    .optimization-note ul {
+      margin-top: 0.4rem;
+      padding-left: 1.2rem;
+    }
+
+    .optimization-note li {
+      font-size: 0.88rem;
+      margin-bottom: 0.2rem;
+    }
   </style>
 </head>
 <body>
@@ -159,6 +198,21 @@
             <li>Standardized RESTful APIs following strict conventions (HTTP methods, snake_case parameters).</li>
             <li>Re-engineered device control workflows (start/stop/next/prev/play) using ThingsBoard RPC APIs instead of polling attribute loops. <strong>Reduced API latency from 3–4s to ~0.5s.</strong></li>
           </ul>
+          
+          <div class="diagram-container">
+            <img 
+              src="holofan_diagram.svg" 
+              alt="Holofan System Architecture" 
+              style="width: 100%; height: auto; max-width: 100%; display: block; margin: 0 auto;"
+            />
+          </div>
+
+          <div class="optimization-note">
+            <strong>System Architecture & Key Optimization Highlight:</strong>
+            <ul>
+              <li><strong>Push vs. Pull Mechanism:</strong> Replaced legacy HTTP polling (which continuously queried status from DB/ThingsBoard) with event-driven ThingsBoard RPC & MQTT streams, eliminating redundant network round-trips and DB overhead.</li>
+            </ul>
+          </div>
         </article>
 
         <!-- Carbonix Automation Test -->
