@@ -1,0 +1,38 @@
+
+flowchart TB
+    subgraph Clients["Clients & Devices"]
+        FE["Vue Frontend"]
+        WS["WebSocket Clients"]
+        IoT["IoT Devices"]
+    end
+
+    subgraph Gateway["Gateway & Communication"]
+        Caddy["Caddy Reverse Proxy"]
+        MQTT["Mosquitto MQTT"]
+    end
+
+    subgraph Application["Application Layer"]
+        API["NestJS API"]
+        Worker["NestJS Worker"]
+    end
+
+    subgraph Storage["Data Layer"]
+        DB[("PostgreSQL + TimescaleDB")]
+        Redis[("Redis - General")]
+        TRedis[("Redis - Telemetry Buffer")]
+    end
+
+    FE -->|"HTTP / REST"| Caddy
+    WS <-->|"WebSocket"| Caddy
+    Caddy --> API
+
+    IoT <-->|"MQTT"| MQTT
+    MQTT <-->|"MQTT integration"| Worker
+
+    API <-->|"Cache / PubSub / Rate Limit"| Redis
+    Worker <-->|"Cache / PubSub"| Redis
+
+    API -->|"Enqueue telemetry"| TRedis
+    Worker -->|"Consume / Flush"| TRedis
+    Worker -->|"Batch persistence"| DB
+    API <-->|"Query / CRUD"| DB

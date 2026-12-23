@@ -1,340 +1,709 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Huynh Le Thuc - Backend Developer Portfolio</title>
-  <meta name="description" content="Detailed work history and technical portfolio of Huynh Le Thuc - Backend Developer.">
-  
-  <!-- Minimalist CSS Framework (Pico.css) -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
-  
-  <style>
-    body {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 2rem 1rem;
-    }
-    header {
-      border-bottom: 1px solid var(--muted-border-color);
-      padding-bottom: 1.5rem;
-      margin-bottom: 2rem;
-    }
-    header h1 {
-      margin-bottom: 0.2rem;
-    }
-    .subtitle {
-      color: var(--primary);
-      font-weight: 600;
-      font-size: 1.25rem;
-      margin-bottom: 0.8rem;
-    }
-    .contact-info {
-      font-size: 0.95rem;
-      color: var(--muted-color);
-    }
-    .contact-info span {
-      margin-right: 1.2rem;
-      display: inline-block;
-    }
-    .badge {
-      display: inline-block;
-      background: var(--card-background-color);
-      border: 1px solid var(--muted-border-color);
-      padding: 0.15rem 0.5rem;
-      border-radius: 4px;
-      font-size: 0.82rem;
-      font-family: monospace;
-      margin-right: 0.3rem;
-      margin-bottom: 0.3rem;
-    }
-    .company-block {
-      margin-bottom: 2.5rem;
-    }
-    .company-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      border-bottom: 1px dashed var(--muted-border-color);
-      padding-bottom: 0.3rem;
-      margin-bottom: 1.2rem;
-    }
-    .company-header h3 {
-      margin: 0;
-    }
-    .date-badge {
-      font-size: 0.9rem;
-      color: var(--muted-color);
-      font-weight: 600;
-    }
-    article {
-      margin-bottom: 1.5rem;
-      padding: 1.25rem;
-      border: 1px solid var(--muted-border-color);
-      border-radius: 8px;
-    }
-    article h4 {
-      margin-bottom: 0.2rem;
-    }
-    .project-meta {
-      font-size: 0.88rem;
-      color: var(--muted-color);
-      margin-bottom: 0.6rem;
-    }
-    .stack-container {
-      margin-bottom: 0.8rem;
-      font-size: 0.9rem;
-    }
-    ul {
-      padding-left: 1.2rem;
-      margin-bottom: 0;
-    }
-    li {
-      margin-bottom: 0.4rem;
-      font-size: 0.93rem;
-    }
-    footer {
-      text-align: center;
-      font-size: 0.85rem;
-      color: var(--muted-color);
-      border-top: 1px solid var(--muted-border-color);
-      padding-top: 1.5rem;
-      margin-top: 3rem;
-    }
-    .diagram-container {
-      background-color: #ffffff;
-      border: 1px solid var(--muted-border-color);
-      border-radius: 8px;
-      padding: 1.5rem;
-      margin: 1rem 0;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      overflow-x: auto;
-    }
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Huynh Le Thuc - Backend Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Detailed work history and technical portfolio of Huynh Le Thuc - Backend Developer."
+    />
 
-    .diagram-container img {
-      width: 100%;
-      height: auto;
-      max-width: 100%;
-      display: block;
-      color-scheme: light;
-      filter: none !important;
-    }
+    <!-- Minimalist CSS Framework (Pico.css) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css"
+    />
 
-    .optimization-note {
-      background-color: var(--card-background-color);
-      border-left: 4px solid var(--primary);
-      padding: 0.8rem 1rem;
-      margin-top: 1rem;
-      font-size: 0.9rem;
-      border-radius: 0 4px 4px 0;
-    }
-    
-    .optimization-note ul {
-      margin-top: 0.4rem;
-      padding-left: 1.2rem;
-    }
+    <style>
+      body {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+      }
+      header {
+        border-bottom: 1px solid var(--muted-border-color);
+        padding-bottom: 1.5rem;
+        margin-bottom: 2rem;
+      }
+      header h1 {
+        margin-bottom: 0.2rem;
+      }
+      .subtitle {
+        color: var(--primary);
+        font-weight: 600;
+        font-size: 1.25rem;
+        margin-bottom: 0.8rem;
+      }
+      .contact-info {
+        font-size: 0.95rem;
+        color: var(--muted-color);
+      }
+      .contact-info span {
+        margin-right: 1.2rem;
+        display: inline-block;
+      }
+      .badge {
+        display: inline-block;
+        background: var(--card-background-color);
+        border: 1px solid var(--muted-border-color);
+        padding: 0.15rem 0.5rem;
+        border-radius: 4px;
+        font-size: 0.82rem;
+        font-family: monospace;
+        margin-right: 0.3rem;
+        margin-bottom: 0.3rem;
+      }
+      .company-block {
+        margin-bottom: 2.5rem;
+      }
+      .company-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        border-bottom: 1px dashed var(--muted-border-color);
+        padding-bottom: 0.3rem;
+        margin-bottom: 1.2rem;
+      }
+      .company-header h3 {
+        margin: 0;
+      }
+      .date-badge {
+        font-size: 0.9rem;
+        color: var(--muted-color);
+        font-weight: 600;
+      }
+      article {
+        margin-bottom: 1.5rem;
+        padding: 1.25rem;
+        border: 1px solid var(--muted-border-color);
+        border-radius: 8px;
+      }
+      article h4 {
+        margin-bottom: 0.2rem;
+      }
+      .project-meta {
+        font-size: 0.88rem;
+        color: var(--muted-color);
+        margin-bottom: 0.6rem;
+      }
+      .stack-container {
+        margin-bottom: 0.8rem;
+        font-size: 0.9rem;
+      }
+      .project-metrics {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+        gap: 0.6rem;
+        margin: 1rem 0;
+      }
+      .project-metric {
+        padding: 0.65rem 0.8rem;
+        border: 1px solid var(--muted-border-color);
+        border-radius: 6px;
+        background: var(--card-background-color);
+      }
+      .project-metric strong,
+      .project-metric span {
+        display: block;
+      }
+      .project-metric strong {
+        color: var(--primary);
+        font-size: 1.1rem;
+      }
+      .project-metric span {
+        color: var(--muted-color);
+        font-size: 0.8rem;
+      }
+      .metrics-context {
+        margin: -0.4rem 0 1rem;
+        color: var(--muted-color);
+        font-size: 0.82rem;
+      }
+      ul {
+        padding-left: 1.2rem;
+        margin-bottom: 0;
+      }
+      li {
+        margin-bottom: 0.4rem;
+        font-size: 0.93rem;
+      }
+      footer {
+        text-align: center;
+        font-size: 0.85rem;
+        color: var(--muted-color);
+        border-top: 1px solid var(--muted-border-color);
+        padding-top: 1.5rem;
+        margin-top: 3rem;
+      }
+      .diagram-container {
+        background-color: #ffffff;
+        border: 1px solid var(--muted-border-color);
+        border-radius: 8px;
+        padding: 1.5rem;
+        margin: 1rem 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow-x: auto;
+      }
 
-    .optimization-note li {
-      font-size: 0.88rem;
-      margin-bottom: 0.2rem;
-    }
-  </style>
-</head>
-<body>
+      .diagram-container img {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+        display: block;
+        color-scheme: light;
+        filter: none !important;
+      }
 
-  <!-- HEADER / ABOUT -->
-  <header>
-    <h1>Huynh Le Thuc</h1>
-    <div class="subtitle">Backend Developer</div>
-    <p>Backend Developer with 2+ years of experience in NestJS, Laravel, Python, and C#, specializing in API development, IoT integration, and video processing pipelines.</p>
-    <div class="contact-info">
-      <span>📍 Quang Ngai Province, Vietnam</span>
-      <span>📧 <a href="mailto:huynhlethuc76@gmail.com">huynhlethuc76@gmail.com</a></span>
-      <span>📱 0356931947</span>
-      <span>🌐 <a href="https://thuchl.io.vn">thuchl.io.vn</a></span>
-    </div>
-  </header>
+      .optimization-note {
+        background-color: var(--card-background-color);
+        border-left: 4px solid var(--primary);
+        padding: 0.8rem 1rem;
+        margin-top: 1rem;
+        font-size: 0.9rem;
+        border-radius: 0 4px 4px 0;
+      }
 
-  <main>
-    <!-- SKILLS -->
-    <section>
-      <h2>Key Competencies</h2>
-      <div>
-        <strong>Languages:</strong>
-        <span class="badge">C#</span><span class="badge">C/C++</span><span class="badge">Python</span><span class="badge">PHP</span><span class="badge">TypeScript</span>
+      .optimization-note ul {
+        margin-top: 0.4rem;
+        padding-left: 1.2rem;
+      }
+
+      .optimization-note li {
+        font-size: 0.88rem;
+        margin-bottom: 0.2rem;
+      }
+      .featured-project {
+        border-top: 3px solid var(--primary);
+      }
+      .project-heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 1rem;
+      }
+      .project-heading h3 {
+        margin-bottom: 0.2rem;
+      }
+      .architecture-diagram {
+        margin: 1rem 0;
+        padding: 1rem;
+        overflow: hidden;
+        border: 1px solid var(--muted-border-color);
+        border-radius: 8px;
+        background: var(--card-background-color);
+      }
+      .architecture-diagram img {
+        display: block;
+        width: 100%;
+        height: auto;
+        cursor: zoom-in;
+      }
+      .architecture-diagram img.is-fullscreen {
+        position: fixed;
+        z-index: 1000;
+        top: 10vh;
+        left: 10vw;
+        width: 80vw;
+        height: 80vh;
+        max-width: none;
+        padding: 1.5rem;
+        object-fit: contain;
+        background: #020817;
+        cursor: zoom-out;
+      }
+      body:has(.architecture-diagram img.is-fullscreen)::after {
+        content: "";
+        position: fixed;
+        z-index: 999;
+        inset: 0;
+        background: rgb(0 0 0 / 0.82);
+      }
+      .architecture-caption {
+        margin: 0.7rem 0 0;
+        color: var(--muted-color);
+        font-size: 0.85rem;
+      }
+      .project-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin-top: 1rem;
+      }
+      @media (max-width: 600px) {
+        .project-heading {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 0;
+        }
+      }
+    </style>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const image = document.getElementById("architecture-image");
+
+        const closeFullscreen = () => {
+          image.classList.remove("is-fullscreen");
+        };
+
+        image.addEventListener("click", () => {
+          image.classList.toggle("is-fullscreen");
+        });
+        document.addEventListener("click", (event) => {
+          if (
+            image.classList.contains("is-fullscreen") &&
+            event.target !== image
+          ) {
+            closeFullscreen();
+          }
+        });
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Escape") closeFullscreen();
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <!-- HEADER / ABOUT -->
+    <header>
+      <h1>Huynh Le Thuc</h1>
+      <div class="subtitle">Backend Developer</div>
+      <p>
+        Backend Developer specializing in NestJS, API architecture, IoT
+        integration, and high-throughput data processing systems.
+      </p>
+      <div class="contact-info">
+        <span>📍 Quang Ngai Province, Vietnam</span>
+        <span
+          >📧
+          <a href="mailto:huynhlethuc76@gmail.com"
+            >huynhlethuc76@gmail.com</a
+          ></span
+        >
+        <span>📱 0356931947</span>
+        <span>🌐 <a href="https://thuchl.io.vn">thuchl.io.vn</a></span>
       </div>
-      <div style="margin-top: 0.5rem;">
-        <strong>Frameworks & Tools:</strong>
-        <span class="badge">NestJS</span><span class="badge">Laravel</span><span class="badge">Avalonia UI</span><span class="badge">MySQL</span><span class="badge">PostgreSQL</span><span class="badge">SQLite</span><span class="badge">Git</span><span class="badge">Docker</span><span class="badge">Bash</span>
-      </div>
-    </section>
+    </header>
 
-    <hr style="margin: 2rem 0;">
-
-    <!-- WORK EXPERIENCE & DETAILED PROJECTS -->
-    <section>
-      <h2>Work Experience & Projects</h2>
-
-      <!-- COMPANY 1: D-SOFT JUNIOR -->
-      <div class="company-block">
-        <div class="company-header">
-          <h3>D-Soft Company | Junior Backend Developer</h3>
-          <span class="date-badge">05/2025 – 04/2026</span>
+    <main>
+      <!-- SKILLS -->
+      <section>
+        <h2>Key Competencies</h2>
+        <div>
+          <strong>Programming Languages:</strong>
+          <span class="badge">TypeScript</span><span class="badge">Python</span
+          ><span class="badge">PHP</span><span class="badge">C/C++</span>
         </div>
+        <div style="margin-top: 0.5rem">
+          <strong>Frameworks:</strong>
+          <span class="badge">NestJS</span><span class="badge">Laravel</span>
+        </div>
+        <div style="margin-top: 0.5rem">
+          <strong>Databases:</strong>
+          <span class="badge">MySQL</span><span class="badge">PostgreSQL</span>
+        </div>
+        <div style="margin-top: 0.5rem">
+          <strong>Tools &amp; Technologies:</strong>
+          <span class="badge">Git</span><span class="badge">Docker</span
+          ><span class="badge">Bash</span>
+        </div>
+        <div style="margin-top: 0.5rem">
+          <strong>Other:</strong>
+          <span class="badge">Avalonia UI</span>
+        </div>
+      </section>
 
-        <!-- Holofan v3.1.0 -->
-        <article>
-          <h4>Project: Holofan Controller (ver 3.1.0)</h4>
-          <div class="project-meta">Period: 12/2025 – 04/2026 | Team Size: 3</div>
+      <hr style="margin: 2rem 0" />
+
+      <!-- FEATURED PERSONAL PROJECT -->
+      <section aria-labelledby="tnexus-title">
+        <h2>Featured Project</h2>
+        <article class="featured-project">
+          <div class="project-heading">
+            <h3 id="tnexus-title">TNexus</h3>
+            <span class="date-badge">Personal Project · v0.9.0</span>
+          </div>
+          <h4>Personal IoT &amp; Telemetry Platform</h4>
+          <p>
+            An end-to-end IoT platform designed and developed independently,
+            covering device management, telemetry ingestion, real-time
+            communication, and backend infrastructure.
+          </p>
+
+          <div class="project-metrics" aria-label="k6 benchmark results">
+            <div class="project-metric">
+              <strong>4,483.20</strong>
+              <span>HTTP requests/s</span>
+            </div>
+            <div class="project-metric">
+              <strong>70.23 ms</strong>
+              <span>p95 HTTP latency</span>
+            </div>
+            <div class="project-metric">
+              <strong>256.14 ms</strong>
+              <span>p99 HTTP latency</span>
+            </div>
+            <div class="project-metric">
+              <strong>0%</strong>
+              <span>HTTP failures</span>
+            </div>
+          </div>
+          <p class="metrics-context">
+            k6 REST telemetry write benchmark, 10 minutes, 1 telemetry
+            record/request, 2,000 simulated devices, 7 backend instances.
+            Services ran on a Ryzen 7 5700X; the k6 load generator ran
+            separately on a Ryzen 5 5600H.
+            <a
+              href="https://github.com/HLThuc/TNexus/blob/main/backend-nestjs/test/k6/results/rest-telemetry-write.md"
+              target="_blank"
+              rel="noopener noreferrer"
+              >View benchmark report</a
+            >.
+          </p>
+
           <div class="stack-container">
             <strong>Tech Stack:</strong>
-            <span class="badge">NestJS</span><span class="badge">ThingsBoard RPC</span><span class="badge">PostgreSQL</span><span class="badge">TypeScript</span>
+            <span class="badge">NestJS</span
+            ><span class="badge">TypeScript</span
+            ><span class="badge">PostgreSQL</span
+            ><span class="badge">TimescaleDB</span
+            ><span class="badge">Redis</span
+            ><span class="badge">MQTT / Mosquitto</span
+            ><span class="badge">WebSocket</span
+            ><span class="badge">Docker</span><span class="badge">Caddy</span
+            ><span class="badge">k6</span>
           </div>
-          <ul>
-            <li>Redesigned and refactored MySQL ERD to eliminate redundancy and enforce Primary/Foreign key constraints.</li>
-            <li>Refactored NestJS backend to align with the new database schema, optimizing complex SQL queries and joins.</li>
-            <li>Standardized RESTful APIs following strict conventions (HTTP methods, snake_case parameters).</li>
-            <li>Re-engineered device control workflows (start/stop/next/prev/play) using ThingsBoard RPC APIs instead of polling attribute loops. <strong>Reduced API latency from 3–4s to ~0.5s.</strong></li>
-          </ul>
-          
-          <div class="diagram-container">
-            <img 
-              src="holofan_diagram.svg" 
-              alt="Holofan System Architecture" 
-              style="width: 100%; height: auto; max-width: 100%; display: block; margin: 0 auto;"
+
+          <h4>Architecture at a glance</h4>
+          <figure class="architecture-diagram">
+            <img
+              id="architecture-image"
+              src="tnexus_architecture.svg"
+              alt="TNexus architecture: Vue frontend and WebSocket clients connect through Caddy to separate NestJS API and worker processes. IoT devices connect through Mosquitto MQTT. The API and worker use PostgreSQL with TimescaleDB, general Redis, and a dedicated Redis telemetry buffer."
+              loading="lazy"
             />
-          </div>
+            <figcaption class="architecture-caption">
+              API and worker are separate processes. Telemetry uses a dedicated
+              Redis buffer before batch persistence.
+            </figcaption>
+          </figure>
+
+          <h4>Engineering highlights</h4>
+          <ul>
+            <li>
+              Designed a modular NestJS backend with separate API and worker
+              processes.
+            </li>
+            <li>
+              Implemented MQTT device communication, authentication, and RPC
+              workflows.
+            </li>
+            <li>
+              Built Redis-backed telemetry buffering with asynchronous batch
+              persistence.
+            </li>
+            <li>
+              Delivered real-time event, telemetry, and attribute updates
+              through WebSocket.
+            </li>
+            <li>
+              Designed telemetry storage and querying with PostgreSQL and
+              TimescaleDB.
+            </li>
+            <li>Implemented Redis-backed caching and rate limiting.</li>
+            <li>
+              Containerized the services with Docker Compose and routed traffic
+              through Caddy.
+            </li>
+          </ul>
 
           <div class="optimization-note">
-            <strong>System Architecture & Key Optimization Highlight:</strong>
+            <strong>Testing</strong>
             <ul>
-              <li><strong>Push vs. Pull Mechanism:</strong> Replaced legacy HTTP polling (which continuously queried status from DB/ThingsBoard) with event-driven ThingsBoard RPC & MQTT streams, eliminating redundant network round-trips and DB overhead.</li>
+              <li>
+                End-to-end tests cover core application workflows, including
+                MQTT and WebSocket flows.
+              </li>
+              <li>
+                k6 test assets cover HTTP and MQTT workloads; no benchmark
+                results are claimed here.
+              </li>
             </ul>
           </div>
-        </article>
-
-        <!-- Carbonix Automation Test -->
-        <article>
-          <h4>Project: Carbonix - Automation Test Tool</h4>
-          <div class="project-meta">Period: 01/2026 – 03/2026 | Team Size: 3</div>
-          <div class="stack-container">
-            <strong>Tech Stack:</strong>
-            <span class="badge">C#</span><span class="badge">Selenium</span><span class="badge">.NET</span>
+          <div class="project-links">
+            <a
+              href="https://github.com/HLThuc/TNexus"
+              target="_blank"
+              rel="noopener noreferrer"
+              role="button"
+              >View source on GitHub</a
+            >
           </div>
-          <ul>
-            <li>Upgraded legacy C# Selenium test automation software to match new platform UI and business workflows.</li>
-          </ul>
         </article>
+      </section>
 
-        <!-- Carbonix VN -->
-        <article>
-          <h4>Project: Carbonix - VN Localization</h4>
-          <div class="project-meta">Period: 12/2025 | Team Size: 7</div>
-          <div class="stack-container">
-            <strong>Tech Stack:</strong>
-            <span class="badge">Laravel</span><span class="badge">Vue.js</span><span class="badge">i18n</span>
+      <hr style="margin: 2rem 0" />
+
+      <!-- WORK EXPERIENCE & DETAILED PROJECTS -->
+      <section>
+        <h2>Work Experience</h2>
+
+        <!-- COMPANY 1: D-SOFT JUNIOR -->
+        <div class="company-block">
+          <div class="company-header">
+            <h3>D-Soft Company | Junior Backend Developer</h3>
+            <span class="date-badge">05/2025 – 04/2026</span>
           </div>
-          <ul>
-            <li>Localized the platform UI/UX into Vietnamese and standardized technical terminology for end-users.</li>
-          </ul>
-        </article>
 
-        <!-- Carbonix Japan -->
-        <article>
-          <h4>Project: Carbonix (Japan Market)</h4>
-          <div class="project-meta">Period: 05/2025 – 11/2025 | Team Size: 30</div>
-          <div class="stack-container">
-            <strong>Tech Stack:</strong>
-            <span class="badge">Laravel</span><span class="badge">PostgreSQL</span><span class="badge">Redis</span><span class="badge">Node.js WebSocket</span><span class="badge">Vue.js</span>
-          </div>
-          <ul>
-            <li>Developed RESTful APIs and backend features based on Japanese client specifications.</li>
-            <li>Optimized database queries and fixed system bugs to maintain production stability.</li>
-          </ul>
-        </article>
-      </div>
+          <!-- Holofan v3.1.0 -->
+          <article>
+            <h4>Project: Holofan Controller (ver 3.1.0)</h4>
+            <div class="project-meta">
+              Period: 12/2025 – 04/2026 | Team Size: 3
+            </div>
+            <div class="stack-container">
+              <strong>Tech Stack:</strong>
+              <span class="badge">NestJS</span
+              ><span class="badge">ThingsBoard RPC</span
+              ><span class="badge">PostgreSQL</span
+              ><span class="badge">TypeScript</span>
+            </div>
+            <ul>
+              <li>
+                Redesigned and refactored MySQL ERD to eliminate redundancy and
+                enforce Primary/Foreign key constraints.
+              </li>
+              <li>
+                Refactored NestJS backend to align with the new database schema,
+                optimizing complex SQL queries and joins.
+              </li>
+              <li>
+                Standardized RESTful APIs following strict conventions (HTTP
+                methods, snake_case parameters).
+              </li>
+              <li>
+                Re-engineered device control workflows
+                (start/stop/next/prev/play) using ThingsBoard RPC APIs instead
+                of polling attribute loops.
+                <strong>Reduced API latency from 3–4s to ~0.5s.</strong>
+              </li>
+            </ul>
 
-      <!-- COMPANY 2: DIPRO-TECH -->
-      <div class="company-block">
-        <div class="company-header">
-          <h3>Dipro-Tech Company | Freelance C# Developer</h3>
-          <span class="date-badge">02/2025 – 07/2025</span>
+            <div class="diagram-container">
+              <img
+                src="holofan_diagram.svg"
+                alt="Holofan System Architecture"
+                style="
+                  width: 100%;
+                  height: auto;
+                  max-width: 100%;
+                  display: block;
+                  margin: 0 auto;
+                "
+              />
+            </div>
+
+            <div class="optimization-note">
+              <strong>System Architecture & Key Optimization Highlight:</strong>
+              <ul>
+                <li>
+                  <strong>Push vs. Pull Mechanism:</strong> Replaced legacy HTTP
+                  polling (which continuously queried status from
+                  DB/ThingsBoard) with event-driven ThingsBoard RPC & MQTT
+                  streams, eliminating redundant network round-trips and DB
+                  overhead.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Carbonix Automation Test -->
+          <article>
+            <h4>Project: Carbonix - Automation Test Tool</h4>
+            <div class="project-meta">
+              Period: 01/2026 – 03/2026 | Team Size: 3
+            </div>
+            <div class="stack-container">
+              <strong>Tech Stack:</strong>
+              <span class="badge">C#</span><span class="badge">Selenium</span
+              ><span class="badge">.NET</span>
+            </div>
+            <ul>
+              <li>
+                Upgraded legacy C# Selenium test automation software to match
+                new platform UI and business workflows.
+              </li>
+            </ul>
+          </article>
+
+          <!-- Carbonix VN -->
+          <article>
+            <h4>Project: Carbonix - VN Localization</h4>
+            <div class="project-meta">Period: 12/2025 | Team Size: 7</div>
+            <div class="stack-container">
+              <strong>Tech Stack:</strong>
+              <span class="badge">Laravel</span><span class="badge">Vue.js</span
+              ><span class="badge">i18n</span>
+            </div>
+            <ul>
+              <li>
+                Localized the platform UI/UX into Vietnamese and standardized
+                technical terminology for end-users.
+              </li>
+            </ul>
+          </article>
+
+          <!-- Carbonix Japan -->
+          <article>
+            <h4>Project: Carbonix (Japan Market)</h4>
+            <div class="project-meta">
+              Period: 05/2025 – 11/2025 | Team Size: 30
+            </div>
+            <div class="stack-container">
+              <strong>Tech Stack:</strong>
+              <span class="badge">Laravel</span
+              ><span class="badge">PostgreSQL</span
+              ><span class="badge">Redis</span
+              ><span class="badge">Node.js WebSocket</span
+              ><span class="badge">Vue.js</span>
+            </div>
+            <ul>
+              <li>
+                Developed RESTful APIs and backend features based on Japanese
+                client specifications.
+              </li>
+              <li>
+                Optimized database queries and fixed system bugs to maintain
+                production stability.
+              </li>
+            </ul>
+          </article>
         </div>
 
-        <article>
-          <h4>Project: Eye Measurement Desktop App</h4>
-          <div class="project-meta">Period: 02/2025 – 07/2025 | Team Size: 10</div>
-          <div class="stack-container">
-            <strong>Tech Stack:</strong>
-            <span class="badge">C#</span><span class="badge">Avalonia UI</span><span class="badge">SQLite</span><span class="badge">Cross-Platform (Win/Ubuntu)</span>
+        <!-- COMPANY 2: DIPRO-TECH -->
+        <div class="company-block">
+          <div class="company-header">
+            <h3>Dipro-Tech Company | Freelance C# Developer</h3>
+            <span class="date-badge">02/2025 – 07/2025</span>
           </div>
-          <ul>
-            <li>Migrated legacy C++ desktop software to C# Avalonia UI to support Windows 7 Embedded and Ubuntu 20.04.</li>
-            <li>Implemented fullstack UI and core backend logic to adjust hardware parameters (backlight brightness, lens distance) based on optical medical specs.</li>
-          </ul>
-        </article>
-      </div>
 
-      <!-- COMPANY 3: D-SOFT INTERN -->
-      <div class="company-block">
-        <div class="company-header">
-          <h3>D-Soft Company | Backend System Intern (Embedded & IoT)</h3>
-          <span class="date-badge">04/2024 – 05/2025</span>
+          <article>
+            <h4>Project: Eye Measurement Desktop App</h4>
+            <div class="project-meta">
+              Period: 02/2025 – 07/2025 | Team Size: 10
+            </div>
+            <div class="stack-container">
+              <strong>Tech Stack:</strong>
+              <span class="badge">C#</span><span class="badge">Avalonia UI</span
+              ><span class="badge">SQLite</span
+              ><span class="badge">Cross-Platform (Win/Ubuntu)</span>
+            </div>
+            <ul>
+              <li>
+                Migrated legacy C++ desktop software to C# Avalonia UI to
+                support Windows 7 Embedded and Ubuntu 20.04.
+              </li>
+              <li>
+                Implemented fullstack UI and core backend logic to adjust
+                hardware parameters (backlight brightness, lens distance) based
+                on optical medical specs.
+              </li>
+            </ul>
+          </article>
         </div>
 
-        <!-- Holofan v1-v3 -->
-        <article>
-          <h4>Project: Holofan Controller (ver 1.0.0 – 3.0.0)</h4>
-          <div class="project-meta">Period: 04/2024 – 02/2025 | Team Size: 8</div>
-          <div class="stack-container">
-            <strong>Tech Stack:</strong>
-            <span class="badge">NestJS</span><span class="badge">C++/OpenCV</span><span class="badge">Python</span><span class="badge">gRPC</span><span class="badge">ThingsBoard</span><span class="badge">MinIO</span><span class="badge">Raspberry Pi</span>
+        <!-- COMPANY 3: D-SOFT INTERN -->
+        <div class="company-block">
+          <div class="company-header">
+            <h3>D-Soft Company | Backend System Intern (Embedded & IoT)</h3>
+            <span class="date-badge">04/2024 – 05/2025</span>
           </div>
-          <ul>
-            <li>Developed Python gateway services on Raspberry Pi 3B+ and integrated ThingsBoard IoT APIs over IP protocols.</li>
-            <li>Rewrote video processing service from Python to C++ using bitwise operations, <strong>boosting processing speed by ~13x</strong> and improving video output quality.</li>
-            <li>Designed RESTful APIs with Swagger for Web and Mobile integration.</li>
-            <li>Engineered an automated playback scheduling module supporting recurring events (Google Calendar style).</li>
-          </ul>
-        </article>
 
-        <!-- Led-Monitor -->
-        <article>
-          <h4>Project: Led-Monitor Controller (ver 1.0.0 – 2.0.0)</h4>
-          <div class="project-meta">Period: 08/2024 – 11/2024 | Team Size: 8</div>
-          <div class="stack-container">
-            <strong>Tech Stack:</strong>
-            <span class="badge">Python</span><span class="badge">Raspberry Pi</span><span class="badge">NestJS</span><span class="badge">ThingsBoard</span>
-          </div>
-          <ul>
-            <li>Adapted Holofan core architecture to control large-screen LED display monitors for corporate events.</li>
-            <li>Rewrote Raspberry Pi LED control logic and implemented fast-forward, playlist modes, and custom loop behaviors.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+          <!-- Holofan v1-v3 -->
+          <article>
+            <h4>Project: Holofan Controller (ver 1.0.0 – 3.0.0)</h4>
+            <div class="project-meta">
+              Period: 04/2024 – 02/2025 | Team Size: 8
+            </div>
+            <div class="stack-container">
+              <strong>Tech Stack:</strong>
+              <span class="badge">NestJS</span
+              ><span class="badge">C++/OpenCV</span
+              ><span class="badge">Python</span><span class="badge">gRPC</span
+              ><span class="badge">ThingsBoard</span
+              ><span class="badge">MinIO</span
+              ><span class="badge">Raspberry Pi</span>
+            </div>
+            <ul>
+              <li>
+                Developed Python gateway services on Raspberry Pi 3B+ and
+                integrated ThingsBoard IoT APIs over IP protocols.
+              </li>
+              <li>
+                Rewrote video processing service from Python to C++ using
+                bitwise operations,
+                <strong>boosting processing speed by ~13x</strong> and improving
+                video output quality.
+              </li>
+              <li>
+                Designed RESTful APIs with Swagger for Web and Mobile
+                integration.
+              </li>
+              <li>
+                Engineered an automated playback scheduling module supporting
+                recurring events (Google Calendar style).
+              </li>
+            </ul>
+          </article>
 
-    <!-- EDUCATION -->
-    <section>
-      <h2>Education</h2>
-      <p>
-        <strong>Da Nang University of Science and Technology</strong> (2018 - 2023)<br>
-        <small>Major: Electrical Engineering | Graduation grade: Good</small>
-      </p>
-    </section>
+          <!-- Led-Monitor -->
+          <article>
+            <h4>Project: Led-Monitor Controller (ver 1.0.0 – 2.0.0)</h4>
+            <div class="project-meta">
+              Period: 08/2024 – 11/2024 | Team Size: 8
+            </div>
+            <div class="stack-container">
+              <strong>Tech Stack:</strong>
+              <span class="badge">Python</span
+              ><span class="badge">Raspberry Pi</span
+              ><span class="badge">NestJS</span
+              ><span class="badge">ThingsBoard</span>
+            </div>
+            <ul>
+              <li>
+                Adapted Holofan core architecture to control large-screen LED
+                display monitors for corporate events.
+              </li>
+              <li>
+                Rewrote Raspberry Pi LED control logic and implemented
+                fast-forward, playlist modes, and custom loop behaviors.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
 
-    <!-- LANGUAGE -->
-    <section>
-      <h2>Language</h2>
-      <p><strong>English:</strong> Intermediate (B1)</p>
-    </section>
-  </main>
+      <!-- EDUCATION -->
+      <section>
+        <h2>Education</h2>
+        <p>
+          <strong>Da Nang University of Science and Technology</strong> (2018 -
+          2023)<br />
+          <small>Major: Electrical Engineering | Graduation grade: Good</small>
+        </p>
+      </section>
 
-  <footer>
-    <p>&copy; 2026 Huynh Le Thuc. Built with plain HTML & Pico.css.</p>
-  </footer>
+      <!-- LANGUAGE -->
+      <section>
+        <h2>Language</h2>
+        <p><strong>English:</strong> Intermediate (B1)</p>
+      </section>
+    </main>
 
-</body>
+    <footer>
+      <p>&copy; 2026 Huynh Le Thuc. Built with plain HTML & Pico.css.</p>
+    </footer>
+  </body>
 </html>
