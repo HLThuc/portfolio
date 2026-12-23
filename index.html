@@ -239,6 +239,10 @@
           gap: 0;
         }
       }
+
+      .project-links + .project-meta {
+        margin-top: 0.8rem;
+      }
     </style>
     <script>
       document.addEventListener("DOMContentLoaded", () => {
@@ -331,6 +335,34 @@
             covering device management, telemetry ingestion, real-time
             communication, and backend infrastructure.
           </p>
+          <div class="project-links">
+            <a
+              href="https://tnexus.thuchl.io.vn/users"
+              target="_blank"
+              rel="noopener noreferrer"
+              role="button"
+              >Open live UI demo</a
+            >
+            <a
+              href="https://api.thuchl.io.vn/api/docs"
+              target="_blank"
+              rel="noopener noreferrer"
+              role="button"
+              >Open Swagger UI</a
+            >
+            <a
+              href="https://github.com/HLThuc/TNexus"
+              target="_blank"
+              rel="noopener noreferrer"
+              role="button"
+              >View source on GitHub</a
+            >
+          </div>
+
+          <div class="project-meta">
+            Demo account: <strong>demo@tnexus.com</strong> /
+            <strong>12345678</strong>
+          </div>
 
           <div class="project-metrics" aria-label="k6 benchmark results">
             <div class="project-metric">
@@ -431,15 +463,6 @@
                 results are claimed here.
               </li>
             </ul>
-          </div>
-          <div class="project-links">
-            <a
-              href="https://github.com/HLThuc/TNexus"
-              target="_blank"
-              rel="noopener noreferrer"
-              role="button"
-              >View source on GitHub</a
-            >
           </div>
         </article>
       </section>
