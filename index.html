@@ -366,15 +366,15 @@
 
           <div class="project-metrics" aria-label="k6 benchmark results">
             <div class="project-metric">
-              <strong>4,483.20</strong>
+              <strong>4,998.51</strong>
               <span>HTTP requests/s</span>
             </div>
             <div class="project-metric">
-              <strong>70.23 ms</strong>
+              <strong>128.07 ms</strong>
               <span>p95 HTTP latency</span>
             </div>
             <div class="project-metric">
-              <strong>256.14 ms</strong>
+              <strong>435.09 ms</strong>
               <span>p99 HTTP latency</span>
             </div>
             <div class="project-metric">
@@ -383,10 +383,11 @@
             </div>
           </div>
           <p class="metrics-context">
-            k6 REST telemetry write benchmark, 10 minutes, 1 telemetry
-            record/request, 2,000 simulated devices, 7 backend instances.
-            Services ran on a Ryzen 7 5700X; the k6 load generator ran
-            separately on a Ryzen 5 5600H.
+            k6 REST telemetry write benchmark, Final Caddy Runs — Release
+            v0.9.0, Run 1, 10 minutes, 5,000 target RPS, 1 telemetry
+            record/request, 2,000 simulated devices, 7 backend instances,
+            zero dropped iterations. Host: Ryzen 7 5700X, 32 GB RAM;
+            k6 load generator: Ryzen 5 5600H, 16 GB RAM.
             <a
               href="https://github.com/HLThuc/TNexus/blob/main/backend-nestjs/test/k6/results/rest-telemetry-write.md"
               target="_blank"
