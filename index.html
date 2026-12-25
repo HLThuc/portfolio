@@ -452,19 +452,6 @@
             </li>
           </ul>
 
-          <div class="optimization-note">
-            <strong>Testing</strong>
-            <ul>
-              <li>
-                End-to-end tests cover core application workflows, including
-                MQTT and WebSocket flows.
-              </li>
-              <li>
-                k6 test assets cover HTTP and MQTT workloads; no benchmark
-                results are claimed here.
-              </li>
-            </ul>
-          </div>
         </article>
       </section>
 
@@ -666,10 +653,10 @@
                 integrated ThingsBoard IoT APIs over IP protocols.
               </li>
               <li>
-                Rewrote video processing service from Python to C++ using
-                bitwise operations,
-                <strong>boosting processing speed by ~13x</strong> and improving
-                video output quality.
+                Re-engineered video processing as a C++/OpenCV microservice,
+                replacing the Python implementation and using bitwise
+                operations to <strong>boost processing speed by ~13x</strong>
+                while improving video output quality.
               </li>
               <li>
                 Designed RESTful APIs with Swagger for Web and Mobile
